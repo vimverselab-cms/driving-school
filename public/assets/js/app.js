@@ -25,7 +25,7 @@
   const p = Booking.pack(UI.param('id'));
   if (!p) {
     document.title = 'Package not found';
-    view.innerHTML = '<div class="wrap" style="padding-block:72px 120px"><div class="empty">' + icon('signpost') + '<h1 style="font-size:2rem">We could not find that package</h1><p>The link may be old. All current packages are on the home page.</p><div class="btn-row"><a class="btn btn-primary" href="/#packages">See packages</a></div></div></div>'; return;
+    view.innerHTML = '<div class="container" style="padding-block:72px 120px"><div class="empty">' + icon('signpost') + '<h1 style="font-size:2rem">We could not find that package</h1><p>The link may be old. All current packages are on the home page.</p><div class="btn-row"><a class="btn btn-primary" href="/#packages">See packages</a></div></div></div>'; return;
   }
   document.title = p.name + ' driving package';
   const manual = /manual|choice/i.test(p.transmission), bike = p.id === 'motorcycle';
@@ -35,7 +35,7 @@
   picked.forEach((t, i) => { const n = Math.floor(p.lessons / picked.length) + (i < p.lessons % picked.length ? 1 : 0); plan.push([n > 1 ? 'Lessons ' + at + '–' + (at + n - 1) : 'Lesson ' + at, t]); at += n; });
   const i = PACKAGES.indexOf(p), sorted = PACKAGES.filter((x) => x !== p && x.id !== 'motorcycle').sort((a, b) => a.price - b.price), down = sorted.filter((x) => x.price < p.price).pop(), up = sorted.find((x) => x.price > p.price);
   const alt = (x, t) => x ? '<a class="opt" href="/package?id=' + x.id + '"><strong>' + t + ': ' + esc(x.name) + '</strong><span>' + x.lessons + ' lessons, ' + money(x.price) + '</span></a>' : '';
-  view.innerHTML = '<div class="wrap"><nav class="crumb" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><a href="/#packages">Packages</a><span>/</span><span>' + esc(p.name) + '</span></nav><div class="detail"><div><section>' + UI.img(p.image, p.name + ' training', 1100, 550, 'detail-hero') +
+  view.innerHTML = '<div class="container"><nav class="crumb" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><a href="/#packages">Packages</a><span>/</span><span>' + esc(p.name) + '</span></nav><div class="detail"><div><section>' + UI.img(p.image, p.name + ' training', 1100, 550, 'detail-hero') +
     '<h1 style="font-size:clamp(2.2rem,5vw,3.8rem)">' + esc(p.name) + '</h1><p class="lead" style="margin-top:16px">' + esc(p.summary) + '</p><dl class="facts"><div><dt>Lessons</dt><dd>' + p.lessons + '</dd></div><div><dt>Each lesson</dt><dd>' + p.minutesPerLesson + ' min</dd></div><div><dt>Vehicle</dt><dd>' + esc(p.vehicle) + '</dd></div><div><dt>Gearbox</dt><dd>' + esc(p.transmission) + '</dd></div></dl></section>' +
     '<section><h2>What the fee covers</h2><div class="grid-2"><ul class="ticks">' + p.includes.map((x) => '<li>' + icon('check') + '<span>' + esc(x) + '</span></li>').join('') + '</ul><ul class="ticks no">' + p.excludes.map((x) => '<li>' + icon('x') + '<span>' + esc(x) + '</span></li>').join('') + '</ul></div></section>' +
     '<section><h2>Lesson by lesson</h2><ol class="plan">' + plan.map((x) => '<li><b>' + x[0] + '</b><span>' + esc(x[1]) + '</span></li>').join('') + '</ol></section>' +
