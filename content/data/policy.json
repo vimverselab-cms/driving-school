@@ -1,0 +1,256 @@
+{
+  "link1": {
+    "text": "Skip to content",
+    "href": "#main",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text1": "Steerwell Driving School",
+  "link2": {
+    "text": "Packages",
+    "href": "/#packages",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link3": {
+    "text": "Courses",
+    "href": "/#courses",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link4": {
+    "text": "Process",
+    "href": "/#process",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link5": {
+    "text": "Instructors",
+    "href": "/#instructors",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link6": {
+    "text": "Areas",
+    "href": "/#areas",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link7": {
+    "text": "Policies",
+    "href": "/policy",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link8": {
+    "text": "Book a slot",
+    "href": "/book",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text2": "Policies",
+  "text3": "How we handle your details, your money and your safety.",
+  "text4": "Privacy",
+  "text5": "Terms",
+  "text6": "Refund and reschedule",
+  "text7": "Safety",
+  "text8": "Privacy",
+  "text9": "We ask for your name, phone number, age and pickup area so that we can plan your lessons. The form does not send them to a server. It places them in a WhatsApp message that you choose to send.",
+  "text10": "What stays in your browser",
+  "text11": "Your chosen package, slot, theme and, if you tick the box, your details are kept in this browser only. Use \"Clear saved details\" on the booking page to remove them.",
+  "text12": "After you message us",
+  "text13": "We use your details to run your course and keep them for as long as the training record is needed. Ask us on WhatsApp to correct or delete them.",
+  "text14": "Terms",
+  "text15": "A booking request becomes a booking when the school confirms it on WhatsApp. Prices on the site are the current fees and can change before you are confirmed.",
+  "text16": "No guaranteed result",
+  "text17": "We teach and prepare you. We do not guarantee a licence, a test date, a completion date or a job.",
+  "text18": "Your part",
+  "text19": "Arrive on time and fit to drive.",
+  "text20": "Bring valid documents.",
+  "text21": "Follow the instructor. The instructor may stop a lesson for safety.",
+  "text22": "Refund and reschedule",
+  "text23": "Move a lesson free of charge by telling us at least 24 hours before it starts. A lesson missed without notice counts as used.",
+  "text24": "Leaving the course",
+  "text25": "Before the first lesson: full refund.",
+  "text26": "After it starts: refund for the lessons you have not used, less one lesson as an administration charge.",
+  "text27": "If we cancel a lesson, we give you a new one.",
+  "text28": "Safety",
+  "text29": "Every training car has dual controls and is checked at the start of the day. Seat belts are worn by everyone in the car. Riders wear a helmet, gloves and guards.",
+  "text30": "Students under 18",
+  "text31": "A guardian signs a consent form before the first lesson.",
+  "text32": "When we do not drive",
+  "text33": "We stop for flooding, very poor visibility, illness or any sign of alcohol or drugs. Weather cancellations are rescheduled free.",
+  "text34": "Ready for lesson one?",
+  "link9": {
+    "text": "Book a slot",
+    "href": "/book",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text35": "One-to-one driving lessons in Dhaka with dual-control cars and patient instructors.",
+  "text36": "Learn",
+  "link10": {
+    "text": "Packages",
+    "href": "/#packages",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link11": {
+    "text": "Syllabus",
+    "href": "/#process",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link12": {
+    "text": "Instructors",
+    "href": "/#instructors",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link13": {
+    "text": "Book a slot",
+    "href": "/book",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text37": "Packages",
+  "link14": {
+    "text": "Automatic",
+    "href": "/package?id=beginner-auto",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link15": {
+    "text": "Manual",
+    "href": "/package?id=beginner-manual",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link16": {
+    "text": "Women-only",
+    "href": "/package?id=women-only",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link17": {
+    "text": "Motorcycle",
+    "href": "/package?id=motorcycle",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text38": "Help",
+  "link18": {
+    "text": "Refund and reschedule",
+    "href": "/policy#refund",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link19": {
+    "text": "Safety",
+    "href": "/policy#safety",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link20": {
+    "text": "Privacy",
+    "href": "/policy#privacy",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link21": {
+    "text": "Terms",
+    "href": "/policy#terms",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text39": "Contact",
+  "link22": {
+    "text": "Chat on WhatsApp",
+    "href": "https://wa.me/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text40": "Cash",
+  "text41": "bKash",
+  "text42": "Nagad",
+  "text43": "Steerwell Driving School",
+  "link23": {
+    "text": "Packages",
+    "href": "/#packages",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link24": {
+    "text": "Courses",
+    "href": "/#courses",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link25": {
+    "text": "Process",
+    "href": "/#process",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link26": {
+    "text": "Instructors",
+    "href": "/#instructors",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link27": {
+    "text": "Areas",
+    "href": "/#areas",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link28": {
+    "text": "Policies",
+    "href": "/policy",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link29": {
+    "text": "Book a slot",
+    "href": "/book",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link30": {
+    "text": "WhatsApp",
+    "href": "https://wa.me/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text44": "Not sure which package? Ask us"
+}

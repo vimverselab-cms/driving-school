@@ -1,0 +1,16 @@
+{
+  "name": "Steerwell Driving School",
+  "tagline": "",
+  "logo": {
+    "src": "/favicon.svg",
+    "alt": "Steerwell Driving School",
+    "title": null,
+    "width": 32,
+    "height": 32,
+    "loading": "eager"
+  },
+  "email": "",
+  "phone": "",
+  "address": "",
+  "social": []
+}

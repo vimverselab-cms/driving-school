@@ -1,0 +1,31 @@
+{
+  "title": "Book a driving lesson — Steerwell Driving School",
+  "description": "Choose a package and a free slot, add the student details and confirm your driving lesson on WhatsApp.",
+  "canonical": null,
+  "robots": {
+    "index": true,
+    "follow": true
+  },
+  "image": "https://images.pexels.com/photos/9518018/pexels-photo-9518018.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+  "imageAlt": null,
+  "og": {
+    "title": "Book a driving lesson — Steerwell Driving School",
+    "description": "Choose a package and a free slot, add the student details and confirm your driving lesson on WhatsApp.",
+    "type": "website"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": null,
+    "description": null
+  },
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Book a driving lesson — Steerwell Driving School",
+    "description": "Choose a package and a free slot, add the student details and confirm your driving lesson on WhatsApp."
+  },
+  "head": [
+    "<link rel=\"icon\" href=\"/assets/img/favicon.svg\">",
+    "<meta name=\"theme-color\" content=\"#F7F9FA\">"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "siteName": "Steerwell Driving School",
+  "titleTemplate": "%s · Steerwell Driving School",
+  "defaultImage": "/og-default.png",
+  "defaultImageAlt": "Steerwell Driving School",
+  "locale": "en_US",
+  "twitterSite": null,
+  "head": [],
+  "schema": null
+}

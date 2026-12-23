@@ -1,0 +1,278 @@
+{
+  "link1": {
+    "text": "Skip to content",
+    "href": "#main",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text1": "Steerwell Driving School",
+  "link2": {
+    "text": "Packages",
+    "href": "/#packages",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link3": {
+    "text": "Courses",
+    "href": "/#courses",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link4": {
+    "text": "Process",
+    "href": "/#process",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link5": {
+    "text": "Instructors",
+    "href": "/#instructors",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link6": {
+    "text": "Areas",
+    "href": "/#areas",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link7": {
+    "text": "Policies",
+    "href": "/policy",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link8": {
+    "text": "Book a slot",
+    "href": "/book",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text2": "Book your first lesson",
+  "text3": "Four short steps. Nothing is charged here, and your seat is held only after the school replies on WhatsApp.",
+  "text4": "1",
+  "text5": "Package",
+  "text6": "2",
+  "text7": "First slot",
+  "text8": "Any",
+  "text9": "Morning",
+  "text10": "Afternoon",
+  "text11": "Weekend",
+  "text12": "Seats are updated by hand, so we confirm the exact time when we reply.",
+  "text13": "3",
+  "text14": "Student",
+  "text15": "Full name",
+  "text16": "Mobile number",
+  "text17": "Age",
+  "text18": "Bring your NID or birth certificate on day one. Do not type the number here.",
+  "text19": "Pickup point",
+  "text20": "Choose an area",
+  "text21": "Guardian name",
+  "text22": "Required for students under 18.",
+  "text23": "Driving experience",
+  "text24": "None",
+  "text25": "A little practice",
+  "text26": "Have a licence, not confident",
+  "text27": "Preferred instructor (optional)",
+  "text28": "No preference",
+  "text29": "Anything we should know? (optional)",
+  "text30": "4",
+  "text31": "Confirm",
+  "text32": "I will bring my ID, two photos and learner permit (if I have one) on day one.",
+  "text33": "The school may contact me about this booking.",
+  "text34": "Save my details in this browser for next time.",
+  "text35": "Continue on WhatsApp",
+  "text36": "Clear saved details",
+  "text37": "See our",
+  "link9": {
+    "text": "refund and reschedule policy",
+    "href": "/policy#refund",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text38": "and",
+  "link10": {
+    "text": "privacy policy",
+    "href": "/policy#privacy",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text39": "Your booking",
+  "text40": "Pay at the school after we confirm.",
+  "text41": "Continue",
+  "text42": "Ready for lesson one?",
+  "link11": {
+    "text": "Book a slot",
+    "href": "/book",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text43": "One-to-one driving lessons in Dhaka with dual-control cars and patient instructors.",
+  "text44": "Learn",
+  "link12": {
+    "text": "Packages",
+    "href": "/#packages",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link13": {
+    "text": "Syllabus",
+    "href": "/#process",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link14": {
+    "text": "Instructors",
+    "href": "/#instructors",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link15": {
+    "text": "Book a slot",
+    "href": "/book",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text45": "Packages",
+  "link16": {
+    "text": "Automatic",
+    "href": "/package?id=beginner-auto",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link17": {
+    "text": "Manual",
+    "href": "/package?id=beginner-manual",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link18": {
+    "text": "Women-only",
+    "href": "/package?id=women-only",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link19": {
+    "text": "Motorcycle",
+    "href": "/package?id=motorcycle",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text46": "Help",
+  "link20": {
+    "text": "Refund and reschedule",
+    "href": "/policy#refund",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link21": {
+    "text": "Safety",
+    "href": "/policy#safety",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link22": {
+    "text": "Privacy",
+    "href": "/policy#privacy",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link23": {
+    "text": "Terms",
+    "href": "/policy#terms",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text47": "Contact",
+  "link24": {
+    "text": "Chat on WhatsApp",
+    "href": "https://wa.me/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text48": "Cash",
+  "text49": "bKash",
+  "text50": "Nagad",
+  "text51": "Steerwell Driving School",
+  "link25": {
+    "text": "Packages",
+    "href": "/#packages",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link26": {
+    "text": "Courses",
+    "href": "/#courses",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link27": {
+    "text": "Process",
+    "href": "/#process",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link28": {
+    "text": "Instructors",
+    "href": "/#instructors",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link29": {
+    "text": "Areas",
+    "href": "/#areas",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link30": {
+    "text": "Policies",
+    "href": "/policy",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link31": {
+    "text": "Book a slot",
+    "href": "/book",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link32": {
+    "text": "WhatsApp",
+    "href": "https://wa.me/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text52": "Not sure which package? Ask us"
+}

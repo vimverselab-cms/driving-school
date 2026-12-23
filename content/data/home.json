@@ -1,0 +1,396 @@
+{
+  "link1": {
+    "text": "Skip to content",
+    "href": "#main",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text1": "Steerwell Driving School",
+  "link2": {
+    "text": "Packages",
+    "href": "/#packages",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link3": {
+    "text": "Courses",
+    "href": "/#courses",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link4": {
+    "text": "Process",
+    "href": "/#process",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link5": {
+    "text": "Instructors",
+    "href": "/#instructors",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link6": {
+    "text": "Areas",
+    "href": "/#areas",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link7": {
+    "text": "Policies",
+    "href": "/policy",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link8": {
+    "text": "Book a slot",
+    "href": "/book",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text2": "Learn to drive the Dhaka road, calmly.",
+  "text3": "One instructor, one student and a car with dual controls. Pick a package, choose your first slot, and confirm it on WhatsApp.",
+  "text4": "When can you practise?",
+  "text5": "Any",
+  "text6": "Morning",
+  "text7": "Afternoon",
+  "text8": "Weekend",
+  "link9": {
+    "text": "Book a slot",
+    "href": "/book",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link10": {
+    "text": "See packages",
+    "href": "#packages",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "image1": {
+    "src": "https://images.pexels.com/photos/9518018/pexels-photo-9518018.jpeg?auto=compress&cs=tinysrgb&w=900&h=1035&fit=crop",
+    "alt": "A learner at the wheel while his teacher leans in at the window",
+    "title": null,
+    "width": 900,
+    "height": 1035,
+    "loading": "eager"
+  },
+  "text9": "12",
+  "text10": "lessons",
+  "text11": "Lesson 4",
+  "text12": "Gears and clutch",
+  "text13": "Pick the package that fits where you are",
+  "text14": "Every price covers fuel, the training car and your own instructor. Licence fees are paid to the authority and are not included.",
+  "text15": "The three car packages, side by side",
+  "image2": {
+    "src": "https://images.pexels.com/photos/20328878/pexels-photo-20328878.jpeg?auto=compress&cs=tinysrgb&w=900&h=1080&fit=crop",
+    "alt": "A driver checking the rear-view mirror",
+    "title": null,
+    "width": 900,
+    "height": 1080,
+    "loading": "lazy"
+  },
+  "text16": "What you will actually practise",
+  "text17": "Non-professional licence prep",
+  "text18": "For driving your own car or bike. Covers road signs, theory and the practical test route.",
+  "text19": "Professional licence prep",
+  "text20": "For driving as a job. Adds longer routes, vehicle checks and passenger care.",
+  "text21": "Theory class",
+  "text22": "Signs, right of way and the questions that come up in the written test.",
+  "text23": "Road practice",
+  "text24": "Quiet lanes first. Main roads only when your instructor agrees you are ready.",
+  "text25": "Night driving",
+  "text26": "Lights, glare and judging distance after sunset.",
+  "text27": "Parking",
+  "text28": "Reverse, parallel and basement parking in real spaces.",
+  "text29": "Highway awareness",
+  "text30": "Speed, following distance and planning ahead outside the city.",
+  "text31": "Twelve lessons, one road",
+  "text32": "This is the automatic package. The number on each sign is the lesson. You move on when you can do the thing described, not when the clock runs out.",
+  "text33": "1",
+  "text34": "Cockpit drill",
+  "text35": "Set the seat, mirrors and belt in under a minute, without being told.",
+  "text36": "2",
+  "text37": "Moving off",
+  "text38": "Start, stop and hold a straight line at walking speed.",
+  "text39": "4",
+  "text40": "Gears and clutch",
+  "text41": "Change up and down smoothly and never coast into a turn.",
+  "text42": "5",
+  "text43": "Turns and position",
+  "text44": "Keep your lane through left, right and U turns.",
+  "text45": "7",
+  "text46": "Junctions",
+  "text47": "Read signals, rickshaws and pedestrians together, then decide.",
+  "text48": "8",
+  "text49": "Lane discipline",
+  "text50": "Change lanes with mirror, signal and shoulder check every time.",
+  "text51": "9",
+  "text52": "Parking",
+  "text53": "Reverse, parallel and bay park within three moves.",
+  "text54": "10",
+  "text55": "Night driving",
+  "text56": "Use dipped lights and judge distance after dark.",
+  "text57": "11",
+  "text58": "Highway awareness",
+  "text59": "Hold a safe gap and plan overtaking early.",
+  "text60": "12",
+  "text61": "Mock test",
+  "text62": "Drive a full test route and get written feedback.",
+  "text63": "Patient people in the next seat",
+  "text64": "Ask for an instructor when you book. The times below are their usual hours, not live availability.",
+  "text65": "The vehicles you will learn in",
+  "text66": "Both training cars have a second brake and clutch on the instructor's side.",
+  "image3": {
+    "src": "https://images.pexels.com/photos/14724241/pexels-photo-14724241.jpeg?auto=compress&cs=tinysrgb&w=900&h=600&fit=crop",
+    "alt": "White three-door hatchback",
+    "title": null,
+    "width": 900,
+    "height": 600,
+    "loading": "lazy"
+  },
+  "text67": "Hatchback, manual",
+  "text68": "Dual control. Small, light and easy to place.",
+  "image4": {
+    "src": "https://images.pexels.com/photos/39026217/pexels-photo-39026217.jpeg?auto=compress&cs=tinysrgb&w=700&h=600&fit=crop",
+    "alt": "Silver sedan parked beside a lawn",
+    "title": null,
+    "width": 700,
+    "height": 600,
+    "loading": "lazy"
+  },
+  "text69": "Sedan, automatic",
+  "text70": "Dual control. Smooth in slow traffic.",
+  "image5": {
+    "src": "https://images.pexels.com/photos/67191/pexels-photo-67191.jpeg?auto=compress&cs=tinysrgb&w=700&h=600&fit=crop",
+    "alt": "Rider in a helmet on a commuter motorcycle",
+    "title": null,
+    "width": 700,
+    "height": 600,
+    "loading": "lazy"
+  },
+  "text71": "Motorcycle, 125 cc",
+  "text72": "Helmet and guards provided.",
+  "image6": {
+    "src": "https://images.pexels.com/photos/5834960/pexels-photo-5834960.jpeg?auto=compress&cs=tinysrgb&w=900&h=675&fit=crop",
+    "alt": "A driver fastening a seat belt",
+    "title": null,
+    "width": 900,
+    "height": 675,
+    "loading": "lazy"
+  },
+  "text73": "Before your first lesson",
+  "text74": "Bring your NID or birth certificate, two passport photos and your learner permit if you have one.",
+  "text75": "Under 18? A guardian must sign a consent form on day one.",
+  "text76": "Training vehicles are insured. Ask us to show you the papers.",
+  "text77": "We prepare you for the test. We never promise a licence, and nobody honest can.",
+  "text78": "What students say",
+  "text79": "4.8",
+  "text80": "Sample score from 126 reviews",
+  "text81": "5",
+  "text82": "84%",
+  "text83": "4",
+  "text84": "12%",
+  "text85": "3",
+  "text86": "3%",
+  "text87": "2",
+  "text88": "1%",
+  "text89": "1",
+  "text90": "0%",
+  "text91": "I stalled eleven times in the first lesson and nobody raised a voice. By lesson nine I drove my mother to Mirpur.",
+  "text92": "Farhana R., beginner manual",
+  "text93": "The women-only theory class made it easy to ask the questions I was embarrassed about.",
+  "text94": "Sadia K., women-only batch",
+  "text95": "I had a licence for six years and never drove. The parking lesson alone was worth it.",
+  "text96": "Imran H., refresher",
+  "text97": "They told me plainly that I needed three more lessons before the test. They were right.",
+  "text98": "Arif M., professional prep",
+  "text99": "Pickup points",
+  "text100": "We collect you from a main road point in these areas, or you can start at the school.",
+  "text101": "Common questions",
+  "text102": "Do I need a learner permit before I start?",
+  "text103": "You can start theory and closed-ground practice without one. You need a valid learner permit before you train on public roads.",
+  "text104": "Will I get a licence at the end?",
+  "text105": "The course prepares you for the test. The licensing authority decides the result, so we do not guarantee it.",
+  "text106": "Can I change my slot?",
+  "text107": "Yes. Tell us on WhatsApp at least 24 hours before the lesson and we move it at no cost.",
+  "text108": "Is the slot confirmed when I submit the form?",
+  "text109": "No. The form opens WhatsApp with your request. Your seat is held after we reply.",
+  "text110": "How do I pay?",
+  "text111": "Pay at the school in cash or mobile banking after we confirm. The website never asks for payment.",
+  "text112": "Ready for lesson one?",
+  "link11": {
+    "text": "Book a slot",
+    "href": "/book",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text113": "One-to-one driving lessons in Dhaka with dual-control cars and patient instructors.",
+  "text114": "Learn",
+  "link12": {
+    "text": "Packages",
+    "href": "/#packages",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link13": {
+    "text": "Syllabus",
+    "href": "/#process",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link14": {
+    "text": "Instructors",
+    "href": "/#instructors",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link15": {
+    "text": "Book a slot",
+    "href": "/book",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text115": "Packages",
+  "link16": {
+    "text": "Automatic",
+    "href": "/package?id=beginner-auto",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link17": {
+    "text": "Manual",
+    "href": "/package?id=beginner-manual",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link18": {
+    "text": "Women-only",
+    "href": "/package?id=women-only",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link19": {
+    "text": "Motorcycle",
+    "href": "/package?id=motorcycle",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text116": "Help",
+  "link20": {
+    "text": "Refund and reschedule",
+    "href": "/policy#refund",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link21": {
+    "text": "Safety",
+    "href": "/policy#safety",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link22": {
+    "text": "Privacy",
+    "href": "/policy#privacy",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link23": {
+    "text": "Terms",
+    "href": "/policy#terms",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text117": "Contact",
+  "link24": {
+    "text": "Chat on WhatsApp",
+    "href": "https://wa.me/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text118": "Cash",
+  "text119": "bKash",
+  "text120": "Nagad",
+  "text121": "Steerwell Driving School",
+  "link25": {
+    "text": "Packages",
+    "href": "/#packages",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link26": {
+    "text": "Courses",
+    "href": "/#courses",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link27": {
+    "text": "Process",
+    "href": "/#process",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link28": {
+    "text": "Instructors",
+    "href": "/#instructors",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link29": {
+    "text": "Areas",
+    "href": "/#areas",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link30": {
+    "text": "Policies",
+    "href": "/policy",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link31": {
+    "text": "Book a slot",
+    "href": "/book",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link32": {
+    "text": "WhatsApp",
+    "href": "https://wa.me/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text122": "Not sure which package? Ask us"
+}

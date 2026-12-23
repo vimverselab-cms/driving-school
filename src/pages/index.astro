@@ -1,0 +1,111 @@
+---
+// Migrated from index.html. Texts, links and images live in content/data/home.json.
+import data from '../../content/data/home.json';
+import { createCms } from '../cms/attrs';
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+const cms = createCms(data);
+---
+
+<BaseLayout
+  file="content/data/home.json"
+  theme={{
+    lang: "en",
+    htmlAttrs: {},
+    bodyAttrs: {"data-page":"home"},
+    styles: ["https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..112,600..800&family=Hind+Siliguri:wght@400;600&family=Inter:wght@400;500;600;700&display=swap","/assets/css/style.css","/theme-bridge.css"],
+  }}
+>
+  <Fragment slot="head">
+    <script is:inline>
+(function () {
+  var dark = false;
+  try {
+    var saved = JSON.parse(localStorage.getItem('ds.theme.v1') || 'null');
+    if (saved) dark = saved === 'dark';
+    else if (window.matchMedia('(prefers-color-scheme: dark)').matches) dark = true;
+    else if (window.matchMedia('(prefers-color-scheme: light)').matches) dark = false;
+  } catch (e) {}
+  document.documentElement.classList.toggle('dark', dark);
+  document.documentElement.style.colorScheme = dark ? 'dark' : 'light';
+})();
+</script>
+    <script is:inline src="https://cdn.tailwindcss.com"></script>
+    <script is:inline>
+tailwind.config = {
+  darkMode: 'class',
+  corePlugins: { preflight: false, container: false },
+  theme: { extend: {
+    colors: { bg: 'var(--bg)', surface: 'var(--surface)', surface2: 'var(--surface-2)', ink: 'var(--text)', muted: 'var(--muted)', line: 'var(--border)', primary: 'var(--primary)', accent: 'var(--accent)' },
+    fontFamily: { display: ['Archivo', 'sans-serif'], body: ['Inter', 'sans-serif'] },
+    borderRadius: { theme: 'var(--radius)' },
+    boxShadow: { theme: 'var(--shadow)' }
+  } }
+};
+</script>
+  </Fragment>
+
+<a {...cms.field('link1', 'link', { class: "skip" })}><span data-cms-text>{cms.text('link1.text')}</span></a>
+
+<header class="site-head"><div class="wrap head-row">
+<a class="logo" href="/"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="9" fill="#1D272E"></rect><circle cx="20" cy="20" r="12" fill="none" stroke="#F4B02A" stroke-width="4"></circle><path d="M8 19h24M20 20v12" stroke="#F4B02A" stroke-width="4"></path><circle cx="20" cy="20" r="3.5" fill="#F7F9FA"></circle></svg><span data-cfg="brand" {...cms.field('text1', 'text')}>{cms.text('text1')}</span></a>
+<nav class="nav" aria-label="Main"><a {...cms.field('link2', 'link')}><span data-cms-text>{cms.text('link2.text')}</span></a><a {...cms.field('link3', 'link')}><span data-cms-text>{cms.text('link3.text')}</span></a><a {...cms.field('link4', 'link')}><span data-cms-text>{cms.text('link4.text')}</span></a><a {...cms.field('link5', 'link')}><span data-cms-text>{cms.text('link5.text')}</span></a><a {...cms.field('link6', 'link')}><span data-cms-text>{cms.text('link6.text')}</span></a><a data-nav="policy" {...cms.field('link7', 'link')}><span data-cms-text>{cms.text('link7.text')}</span></a></nav>
+<div class="head-tools"><button type="button" class="icon-btn" data-theme-toggle="" aria-label="Switch theme"><i data-lucide="sun" class="sun"></i><i data-lucide="moon" class="moon"></i></button><a {...cms.field('link8', 'link', { class: "btn btn-primary btn-sm" })}><span data-cms-text>{cms.text('link8.text')}</span></a><button type="button" class="icon-btn menu-btn" data-open="menu" aria-expanded="false" aria-controls="menu" aria-label="Open menu"><i data-lucide="menu"></i></button></div>
+</div></header>
+<main id="main" tabindex="-1" style="outline:none">
+
+<section class="hero"><div class="wrap hero-grid"><div>
+<h1 {...cms.field('text2', 'text')}>{cms.text('text2')}</h1>
+<p {...cms.field('text3', 'text', { class: "lead" })}>{cms.text('text3')}</p>
+<p class="label" id="batch-label"><strong {...cms.field('text4', 'text')}>{cms.text('text4')}</strong></p>
+<div class="seg" role="group" aria-labelledby="batch-label"><button type="button" data-batch="any" aria-pressed="false" {...cms.field('text5', 'text')}>{cms.text('text5')}</button><button type="button" data-batch="morning" aria-pressed="false" {...cms.field('text6', 'text')}>{cms.text('text6')}</button><button type="button" data-batch="afternoon" aria-pressed="false" {...cms.field('text7', 'text')}>{cms.text('text7')}</button><button type="button" data-batch="weekend" aria-pressed="false" {...cms.field('text8', 'text')}>{cms.text('text8')}</button></div>
+<div class="btn-row"><a {...cms.field('link9', 'link', { class: "btn btn-primary" })}><span data-cms-text>{cms.text('link9.text')}</span></a><a {...cms.field('link10', 'link', { class: "btn btn-ghost" })}><span data-cms-text>{cms.text('link10.text')}</span></a></div></div>
+<div class="hero-photo"><img onerror="this.onerror=null;this.src='/assets/img/fallback.svg'" {...cms.field('image1', 'image')} /><div class="sign"><b id="hero-lessons" {...cms.field('text9', 'text')}>{cms.text('text9')}</b><span {...cms.field('text10', 'text')}>{cms.text('text10')}</span></div>
+<div class="ring-card"><svg viewBox="0 0 52 52" aria-hidden="true"><circle cx="26" cy="26" r="20"></circle><circle cx="26" cy="26" r="20"></circle></svg><p><strong {...cms.field('text11', 'text')}>{cms.text('text11')}</strong><br /><span {...cms.field('text12', 'text')}>{cms.text('text12')}</span></p></div></div></div>
+<div class="road" aria-hidden="true"></div></section>
+<section id="packages"><div class="wrap"><div class="sec-head"><h2 {...cms.field('text13', 'text')}>{cms.text('text13')}</h2><p {...cms.field('text14', 'text')}>{cms.text('text14')}</p></div><div class="pk-grid" id="packages-grid"></div>
+<div class="sec-head" style="margin:88px 0 26px"><h2 style="font-size:1.9rem" {...cms.field('text15', 'text')}>{cms.text('text15')}</h2></div><div class="table-wrap cmp" id="compare" tabindex="0" role="region" aria-label="Package comparison"></div></div></section>
+<section class="courses" id="courses"><div class="wrap course-grid"><div class="course-photo"><img onerror="this.onerror=null;this.src='/assets/img/fallback.svg'" {...cms.field('image2', 'image')} /></div><div><div class="sec-head"><h2 {...cms.field('text16', 'text')}>{cms.text('text16')}</h2></div><div class="course-list">
+<div><i data-lucide="id-card" aria-hidden="true"></i><div><h3 {...cms.field('text17', 'text')}>{cms.text('text17')}</h3><p {...cms.field('text18', 'text')}>{cms.text('text18')}</p></div></div><div><i data-lucide="briefcase-business" aria-hidden="true"></i><div><h3 {...cms.field('text19', 'text')}>{cms.text('text19')}</h3><p {...cms.field('text20', 'text')}>{cms.text('text20')}</p></div></div><div><i data-lucide="book-open" aria-hidden="true"></i><div><h3 {...cms.field('text21', 'text')}>{cms.text('text21')}</h3><p {...cms.field('text22', 'text')}>{cms.text('text22')}</p></div></div><div><i data-lucide="route" aria-hidden="true"></i><div><h3 {...cms.field('text23', 'text')}>{cms.text('text23')}</h3><p {...cms.field('text24', 'text')}>{cms.text('text24')}</p></div></div><div><i data-lucide="moon" aria-hidden="true"></i><div><h3 {...cms.field('text25', 'text')}>{cms.text('text25')}</h3><p {...cms.field('text26', 'text')}>{cms.text('text26')}</p></div></div><div><i data-lucide="square-parking" aria-hidden="true"></i><div><h3 {...cms.field('text27', 'text')}>{cms.text('text27')}</h3><p {...cms.field('text28', 'text')}>{cms.text('text28')}</p></div></div><div><i data-lucide="gauge" aria-hidden="true"></i><div><h3 {...cms.field('text29', 'text')}>{cms.text('text29')}</h3><p {...cms.field('text30', 'text')}>{cms.text('text30')}</p></div></div></div></div></div></section>
+<section class="syllabus" id="process"><div class="wrap"><div class="sec-head"><h2 {...cms.field('text31', 'text')}>{cms.text('text31')}</h2><p {...cms.field('text32', 'text')}>{cms.text('text32')}</p></div><ol class="track">
+<li data-reveal=""><div class="sign"><b {...cms.field('text33', 'text')}>{cms.text('text33')}</b></div><div><h3 {...cms.field('text34', 'text')}>{cms.text('text34')}</h3><p {...cms.field('text35', 'text')}>{cms.text('text35')}</p></div></li><li data-reveal=""><div class="sign"><b {...cms.field('text36', 'text')}>{cms.text('text36')}</b></div><div><h3 {...cms.field('text37', 'text')}>{cms.text('text37')}</h3><p {...cms.field('text38', 'text')}>{cms.text('text38')}</p></div></li><li data-reveal=""><div class="sign"><b {...cms.field('text39', 'text')}>{cms.text('text39')}</b></div><div><h3 {...cms.field('text40', 'text')}>{cms.text('text40')}</h3><p {...cms.field('text41', 'text')}>{cms.text('text41')}</p></div></li><li data-reveal=""><div class="sign"><b {...cms.field('text42', 'text')}>{cms.text('text42')}</b></div><div><h3 {...cms.field('text43', 'text')}>{cms.text('text43')}</h3><p {...cms.field('text44', 'text')}>{cms.text('text44')}</p></div></li><li data-reveal=""><div class="sign"><b {...cms.field('text45', 'text')}>{cms.text('text45')}</b></div><div><h3 {...cms.field('text46', 'text')}>{cms.text('text46')}</h3><p {...cms.field('text47', 'text')}>{cms.text('text47')}</p></div></li><li data-reveal=""><div class="sign"><b {...cms.field('text48', 'text')}>{cms.text('text48')}</b></div><div><h3 {...cms.field('text49', 'text')}>{cms.text('text49')}</h3><p {...cms.field('text50', 'text')}>{cms.text('text50')}</p></div></li><li data-reveal=""><div class="sign"><b {...cms.field('text51', 'text')}>{cms.text('text51')}</b></div><div><h3 {...cms.field('text52', 'text')}>{cms.text('text52')}</h3><p {...cms.field('text53', 'text')}>{cms.text('text53')}</p></div></li><li data-reveal=""><div class="sign"><b {...cms.field('text54', 'text')}>{cms.text('text54')}</b></div><div><h3 {...cms.field('text55', 'text')}>{cms.text('text55')}</h3><p {...cms.field('text56', 'text')}>{cms.text('text56')}</p></div></li><li data-reveal=""><div class="sign"><b {...cms.field('text57', 'text')}>{cms.text('text57')}</b></div><div><h3 {...cms.field('text58', 'text')}>{cms.text('text58')}</h3><p {...cms.field('text59', 'text')}>{cms.text('text59')}</p></div></li><li data-reveal=""><div class="sign"><b {...cms.field('text60', 'text')}>{cms.text('text60')}</b></div><div><h3 {...cms.field('text61', 'text')}>{cms.text('text61')}</h3><p {...cms.field('text62', 'text')}>{cms.text('text62')}</p></div></li></ol></div></section>
+<section id="instructors"><div class="wrap"><div class="sec-head"><h2 {...cms.field('text63', 'text')}>{cms.text('text63')}</h2><p {...cms.field('text64', 'text')}>{cms.text('text64')}</p></div><div class="people" id="people"></div></div></section>
+<section style="padding-top:0"><div class="wrap"><div class="sec-head"><h2 {...cms.field('text65', 'text')}>{cms.text('text65')}</h2><p {...cms.field('text66', 'text')}>{cms.text('text66')}</p></div><div class="fleet">
+<figure><img onerror="this.onerror=null;this.src='/assets/img/fallback.svg'" {...cms.field('image3', 'image')} /><figcaption><h3 {...cms.field('text67', 'text')}>{cms.text('text67')}</h3><span {...cms.field('text68', 'text')}>{cms.text('text68')}</span></figcaption></figure><figure><img onerror="this.onerror=null;this.src='/assets/img/fallback.svg'" {...cms.field('image4', 'image')} /><figcaption><h3 {...cms.field('text69', 'text')}>{cms.text('text69')}</h3><span {...cms.field('text70', 'text')}>{cms.text('text70')}</span></figcaption></figure><figure><img onerror="this.onerror=null;this.src='/assets/img/fallback.svg'" {...cms.field('image5', 'image')} /><figcaption><h3 {...cms.field('text71', 'text')}>{cms.text('text71')}</h3><span {...cms.field('text72', 'text')}>{cms.text('text72')}</span></figcaption></figure></div></div></section>
+<section class="safety" id="safety"><div class="wrap safety-grid"><img onerror="this.onerror=null;this.src='/assets/img/fallback.svg'" {...cms.field('image6', 'image')} /><div><h2 {...cms.field('text73', 'text')}>{cms.text('text73')}</h2><ul>
+<li><i data-lucide="file-text" aria-hidden="true"></i><span {...cms.field('text74', 'text')}>{cms.text('text74')}</span></li><li><i data-lucide="users" aria-hidden="true"></i><span {...cms.field('text75', 'text')}>{cms.text('text75')}</span></li><li><i data-lucide="shield-check" aria-hidden="true"></i><span {...cms.field('text76', 'text')}>{cms.text('text76')}</span></li><li><i data-lucide="scale" aria-hidden="true"></i><span {...cms.field('text77', 'text')}>{cms.text('text77')}</span></li></ul></div></div></section>
+<section><div class="wrap reviews"><div class="score"><h2 style="font-size:1.6rem;margin-bottom:18px" {...cms.field('text78', 'text')}>{cms.text('text78')}</h2><b {...cms.field('text79', 'text')}>{cms.text('text79')}</b><p {...cms.field('text80', 'text', { class: "muted" })}>{cms.text('text80')}</p><div class="bars"><div><span {...cms.field('text81', 'text')}>{cms.text('text81')}</span><i style="--p:84%"></i><span {...cms.field('text82', 'text')}>{cms.text('text82')}</span></div><div><span {...cms.field('text83', 'text')}>{cms.text('text83')}</span><i style="--p:12%"></i><span {...cms.field('text84', 'text')}>{cms.text('text84')}</span></div><div><span {...cms.field('text85', 'text')}>{cms.text('text85')}</span><i style="--p:3%"></i><span {...cms.field('text86', 'text')}>{cms.text('text86')}</span></div><div><span {...cms.field('text87', 'text')}>{cms.text('text87')}</span><i style="--p:1%"></i><span {...cms.field('text88', 'text')}>{cms.text('text88')}</span></div><div><span {...cms.field('text89', 'text')}>{cms.text('text89')}</span><i style="--p:0%"></i><span {...cms.field('text90', 'text')}>{cms.text('text90')}</span></div></div></div><div class="quotes">
+<blockquote><p {...cms.field('text91', 'text')}>{cms.text('text91')}</p><footer {...cms.field('text92', 'text')}>{cms.text('text92')}</footer></blockquote><blockquote><p {...cms.field('text93', 'text')}>{cms.text('text93')}</p><footer {...cms.field('text94', 'text')}>{cms.text('text94')}</footer></blockquote><blockquote><p {...cms.field('text95', 'text')}>{cms.text('text95')}</p><footer {...cms.field('text96', 'text')}>{cms.text('text96')}</footer></blockquote><blockquote><p {...cms.field('text97', 'text')}>{cms.text('text97')}</p><footer {...cms.field('text98', 'text')}>{cms.text('text98')}</footer></blockquote></div></div></section>
+<section id="areas" style="padding-top:0"><div class="wrap two"><div><h2 {...cms.field('text99', 'text')}>{cms.text('text99')}</h2><p style="margin-top:14px" {...cms.field('text100', 'text', { class: "lead" })}>{cms.text('text100')}</p><div class="pickups" id="areas-list"></div></div><div><h2 style="margin-bottom:16px" {...cms.field('text101', 'text')}>{cms.text('text101')}</h2>
+<div class="faq"><details><summary><span {...cms.field('text102', 'text')}>{cms.text('text102')}</span></summary><p {...cms.field('text103', 'text')}>{cms.text('text103')}</p></details>
+<details><summary><span {...cms.field('text104', 'text')}>{cms.text('text104')}</span></summary><p {...cms.field('text105', 'text')}>{cms.text('text105')}</p></details>
+<details><summary><span {...cms.field('text106', 'text')}>{cms.text('text106')}</span></summary><p {...cms.field('text107', 'text')}>{cms.text('text107')}</p></details>
+<details><summary><span {...cms.field('text108', 'text')}>{cms.text('text108')}</span></summary><p {...cms.field('text109', 'text')}>{cms.text('text109')}</p></details>
+<details><summary><span {...cms.field('text110', 'text')}>{cms.text('text110')}</span></summary><p {...cms.field('text111', 'text')}>{cms.text('text111')}</p></details></div></div></div></section>
+</main>
+<footer class="site-foot"><div class="wrap"><div class="foot-cta"><p {...cms.field('text112', 'text')}>{cms.text('text112')}</p><a {...cms.field('link11', 'link', { class: "btn btn-primary" })}><span data-cms-text>{cms.text('link11.text')}</span></a></div>
+<div class="foot-grid"><div class="foot-brand"><p class="foot-name" data-cfg="brand"></p><p {...cms.field('text113', 'text')}>{cms.text('text113')}</p><div class="social"><a href="#" aria-label="Facebook"><i data-lucide="facebook" aria-hidden="true"></i></a><a href="#" aria-label="Instagram"><i data-lucide="instagram" aria-hidden="true"></i></a><a href="#" aria-label="YouTube"><i data-lucide="youtube" aria-hidden="true"></i></a><a href="https://wa.me/" data-wa="" aria-label="WhatsApp"><i data-lucide="message-circle" aria-hidden="true"></i></a></div></div>
+<nav aria-label="Learn"><h2 {...cms.field('text114', 'text')}>{cms.text('text114')}</h2><ul><li><a {...cms.field('link12', 'link')}><span data-cms-text>{cms.text('link12.text')}</span></a></li><li><a {...cms.field('link13', 'link')}><span data-cms-text>{cms.text('link13.text')}</span></a></li><li><a {...cms.field('link14', 'link')}><span data-cms-text>{cms.text('link14.text')}</span></a></li><li><a {...cms.field('link15', 'link')}><span data-cms-text>{cms.text('link15.text')}</span></a></li></ul></nav>
+<nav aria-label="Packages"><h2 {...cms.field('text115', 'text')}>{cms.text('text115')}</h2><ul><li><a {...cms.field('link16', 'link')}><span data-cms-text>{cms.text('link16.text')}</span></a></li><li><a {...cms.field('link17', 'link')}><span data-cms-text>{cms.text('link17.text')}</span></a></li><li><a {...cms.field('link18', 'link')}><span data-cms-text>{cms.text('link18.text')}</span></a></li><li><a {...cms.field('link19', 'link')}><span data-cms-text>{cms.text('link19.text')}</span></a></li></ul></nav>
+<nav aria-label="Help"><h2 {...cms.field('text116', 'text')}>{cms.text('text116')}</h2><ul><li><a {...cms.field('link20', 'link')}><span data-cms-text>{cms.text('link20.text')}</span></a></li><li><a {...cms.field('link21', 'link')}><span data-cms-text>{cms.text('link21.text')}</span></a></li><li><a {...cms.field('link22', 'link')}><span data-cms-text>{cms.text('link22.text')}</span></a></li><li><a {...cms.field('link23', 'link')}><span data-cms-text>{cms.text('link23.text')}</span></a></li></ul></nav>
+<div><h2 {...cms.field('text117', 'text')}>{cms.text('text117')}</h2><ul class="foot-contact"><li><i data-lucide="message-circle" aria-hidden="true"></i><a data-wa="" {...cms.field('link24', 'link')}><span data-cms-text>{cms.text('link24.text')}</span></a></li><li><i data-lucide="phone" aria-hidden="true"></i><a href="tel:" data-tel=""><span data-cfg="phone"></span></a></li><li><i data-lucide="mail" aria-hidden="true"></i><a href="mailto:" data-mail=""><span data-cfg="email"></span></a></li><li><i data-lucide="map-pin" aria-hidden="true"></i><span data-cfg="address"></span></li><li><i data-lucide="clock" aria-hidden="true"></i><span data-cfg="hours"></span></li></ul></div></div>
+<div class="foot-end"><p>© <span data-cfg="year"></span> <span data-cfg="brand"></span></p><p class="foot-chips"><span {...cms.field('text118', 'text')}>{cms.text('text118')}</span><span {...cms.field('text119', 'text')}>{cms.text('text119')}</span><span {...cms.field('text120', 'text')}>{cms.text('text120')}</span></p></div></div></footer>
+<div id="scrim"></div>
+<div class="sheet menu" id="menu" role="dialog" aria-modal="true" aria-label="Menu" aria-hidden="true" hidden="">
+<div class="sheet-head"><span class="logo"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="9" fill="#1D272E"></rect><circle cx="20" cy="20" r="12" fill="none" stroke="#F4B02A" stroke-width="4"></circle><path d="M8 19h24M20 20v12" stroke="#F4B02A" stroke-width="4"></path><circle cx="20" cy="20" r="3.5" fill="#F7F9FA"></circle></svg><span data-cfg="brand" {...cms.field('text121', 'text')}>{cms.text('text121')}</span></span><button type="button" class="icon-btn" data-close="" aria-label="Close menu"><i data-lucide="x"></i></button></div>
+<nav class="menu-links" aria-label="Mobile"><a style="--i:0" data-close="" {...cms.field('link25', 'link')}><span data-cms-text>{cms.text('link25.text')}</span></a><a style="--i:1" data-close="" {...cms.field('link26', 'link')}><span data-cms-text>{cms.text('link26.text')}</span></a><a style="--i:2" data-close="" {...cms.field('link27', 'link')}><span data-cms-text>{cms.text('link27.text')}</span></a><a style="--i:3" data-close="" {...cms.field('link28', 'link')}><span data-cms-text>{cms.text('link28.text')}</span></a><a style="--i:4" data-close="" {...cms.field('link29', 'link')}><span data-cms-text>{cms.text('link29.text')}</span></a><a data-nav="policy" style="--i:5" data-close="" {...cms.field('link30', 'link')}><span data-cms-text>{cms.text('link30.text')}</span></a></nav>
+<div class="sheet-body btn-row"><a {...cms.field('link31', 'link', { class: "btn btn-primary" })}><span data-cms-text>{cms.text('link31.text')}</span></a><a data-wa="" {...cms.field('link32', 'link', { class: "btn btn-ghost" })}><span data-cms-text>{cms.text('link32.text')}</span></a></div>
+</div>
+
+<button type="button" class="to-top" aria-label="Back to top"><i data-lucide="arrow-up"></i></button>
+<a class="wa-bubble" data-wa="Assalamu alaikum, which driving package is right for me?" href="https://wa.me/" aria-label="Chat on WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.65.08-.3-.15-1.25-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.53.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.91-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.07c.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.69.62.71.23 1.36.2 1.87.12.57-.08 1.76-.72 2-1.41.25-.7.25-1.29.18-1.41-.07-.13-.27-.2-.57-.35M12.05 21.79h0a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.89-9.88a9.83 9.83 0 0 1 9.88 9.89c0 5.45-4.44 9.88-9.89 9.88m8.42-18.3A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.89a11.82 11.82 0 0 0-3.47-8.42"></path></svg><span {...cms.field('text122', 'text', { class: "wa-tip" })}>{cms.text('text122')}</span></a>
+<script is:inline src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+<script is:inline src="/assets/js/config.js"></script>
+<script is:inline src="/assets/js/data.js"></script>
+<script is:inline src="/assets/js/ui.js"></script>
+<script is:inline src="/assets/js/booking.js"></script>
+<script is:inline src="/assets/js/app.js"></script>
+
+
+
+</BaseLayout>

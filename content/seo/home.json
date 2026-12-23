@@ -1,0 +1,49 @@
+{
+  "title": "Steerwell Driving School — one-to-one driving lessons in Dhaka",
+  "description": "A driving school for Dhaka with one-to-one lessons, dual-control cars, a clear syllabus and slot booking on WhatsApp.",
+  "canonical": null,
+  "robots": {
+    "index": true,
+    "follow": true
+  },
+  "image": "https://images.pexels.com/photos/9518018/pexels-photo-9518018.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+  "imageAlt": null,
+  "og": {
+    "title": "Steerwell Driving School — one-to-one driving lessons in Dhaka",
+    "description": "A driving school for Dhaka with one-to-one lessons, dual-control cars, a clear syllabus and slot booking on WhatsApp.",
+    "type": "website"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": null,
+    "description": null
+  },
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "EducationalOrganization",
+        "name": "Steerwell Driving School",
+        "description": "A driving school for Dhaka with one-to-one lessons, dual-control cars, a clear syllabus and slot booking on WhatsApp.",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Dhaka",
+          "addressCountry": "BD"
+        }
+      },
+      {
+        "@type": "Course",
+        "name": "Beginner driving course",
+        "description": "Twelve one-to-one driving lessons with theory and a mock test.",
+        "provider": {
+          "@type": "EducationalOrganization",
+          "name": "Steerwell Driving School"
+        }
+      }
+    ]
+  },
+  "head": [
+    "<link rel=\"icon\" href=\"/assets/img/favicon.svg\">",
+    "<meta name=\"theme-color\" content=\"#F7F9FA\">"
+  ]
+}

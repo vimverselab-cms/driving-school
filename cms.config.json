@@ -1,0 +1,7 @@
+{
+  "version": 1,
+  "name": "Steerwell Driving School",
+  "siteUrl": "",
+  "contentDir": "content",
+  "blocksDir": "src/blocks"
+}
